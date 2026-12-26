@@ -398,7 +398,7 @@ function renderCreditsModal(): string {
         <p>
           • <strong>Visual Art:</strong> Neo-noir frosted-glass portraits & scenes generated with Google Gemini (Nano Banana).<br/>
           • <strong>English Voice Acting:</strong> Offline open-source Kokoro-82M neural TTS (Apache-2.0 licensed voices: bf_emma, am_michael, af_bella, bm_george).<br/>
-          • <strong>Music & Acoustic Engine:</strong> Real-time Web Audio API three-band BiquadFilterNode isolation, 587/880 Hz bell harmonic, 2.8–4.5 kHz brass scrape, 60/120 Hz diesel hum, glass shatter Foley & optional Flow Music Plus underscore.<br/>
+          • <strong>Music & Acoustic Engine:</strong> Original instrumental score generated with Google Flow Music Plus (“Rain and Shadows” & “Noir Climax”, commercial Plus tier), paired with real-time Web Audio API three-band BiquadFilterNode isolation, 587/880 Hz bell harmonic, 2.8–4.5 kHz brass scrape, 60/120 Hz diesel hum, and glass shatter Foley.<br/>
           • <strong>Code & Design:</strong> Deterministic TypeScript Truth Graph, Vite static bundle, zero third-party copyrighted IP.
         </p>
         <div style="text-align:right;margin-top:14px;">

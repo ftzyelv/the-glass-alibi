@@ -193,15 +193,25 @@ def build_audio() -> None:
     mix = np.zeros(total, dtype=np.float32)
     t_all = np.arange(total, dtype=np.float32) / SR
 
-    # Subtle noir minor cello drone bed (D2 + A2 + F3) + rain
-    drone = (
-        np.sin(2 * np.pi * 73.42 * t_all) * 0.08
-        + np.sin(2 * np.pi * 110.0 * t_all) * 0.05
-        + np.sin(2 * np.pi * 174.61 * t_all) * 0.025
-    ) * (0.78 + 0.22 * np.sin(2 * np.pi * 0.17 * t_all))
-    rng = np.random.default_rng(7)
-    rain = rng.normal(0, 0.018, total).astype(np.float32)
-    mix += drone + rain
+    # Prefer Flow Music Plus underscore if available; otherwise subtle noir cello drone bed
+    bgm_path = AUD_DIR / "bgm_noir_loop.mp3"
+    if bgm_path.exists():
+        bgm = decode_mp3_mono(bgm_path)
+        if len(bgm) < total:
+            reps = (total // len(bgm)) + 1
+            bgm = np.tile(bgm, reps)
+        mix += bgm[:total] * 0.34
+        rng = np.random.default_rng(7)
+        mix += rng.normal(0, 0.012, total).astype(np.float32)
+    else:
+        drone = (
+            np.sin(2 * np.pi * 73.42 * t_all) * 0.08
+            + np.sin(2 * np.pi * 110.0 * t_all) * 0.05
+            + np.sin(2 * np.pi * 174.61 * t_all) * 0.025
+        ) * (0.78 + 0.22 * np.sin(2 * np.pi * 0.17 * t_all))
+        rng = np.random.default_rng(7)
+        rain = rng.normal(0, 0.018, total).astype(np.float32)
+        mix += drone + rain
 
     # Voice clips synced to scenes
     ev_voice = decode_mp3_mono(AUD_DIR / "evelyn_statement.mp3")

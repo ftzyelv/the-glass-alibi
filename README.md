@@ -23,5 +23,6 @@ npm run build
 ## AI Disclosure & Credits
 - **Visual Art (6 scenes & portraits)**: Google Gemini (Nano Banana).
 - **English Voice Acting (7 neural clips)**: Offline open-source [Kokoro-82M](https://github.com/thewh1teagle/kokoro-onnx) (Apache-2.0 licensed voices: `bf_emma`, `am_michael`, `af_bella`, `bm_george`).
+- **Original Score**: Google Flow Music Plus ("Rain and Shadows" & "Noir Climax", commercial Plus tier).
 - **Acoustic Engine & Foley**: Real-time Web Audio API synthesis & three-band filtering (`BiquadFilterNode`).
 - **Code & Design**: Deterministic TypeScript Truth Graph + Vite static bundle. Zero third-party copyrighted IP.
