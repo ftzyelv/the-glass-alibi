@@ -1,0 +1,7 @@
+node_modules
+dist
+scripts/models
+*.log
+*.mp4
+.DS_Store
+public/assets/audio/_tmp_*

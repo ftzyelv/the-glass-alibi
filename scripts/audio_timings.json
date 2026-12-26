@@ -1,0 +1,153 @@
+{
+  "evelyn_statement": {
+    "file": "./assets/audio/evelyn_statement.mp3",
+    "duration": 14.07,
+    "bytes": 226220,
+    "transcript": [
+      {
+        "start": 0.25,
+        "end": 3.24,
+        "text": "I stayed locked inside the East Wing archive all night.",
+        "isLieSegment": false
+      },
+      {
+        "start": 3.59,
+        "end": 6.27,
+        "text": "The glass doors are soundproof. I never heard a thing.",
+        "isLieSegment": false
+      },
+      {
+        "start": 6.67,
+        "end": 10.77,
+        "text": "At eleven eighteen, I was cataloging Arthur's letters in dead silence.",
+        "isLieSegment": true
+      },
+      {
+        "start": 11.22,
+        "end": 13.72,
+        "text": "You can verify the gasket seals yourself.",
+        "isLieSegment": false
+      }
+    ]
+  },
+  "evelyn_crack": {
+    "file": "./assets/audio/evelyn_crack.mp3",
+    "duration": 7.61,
+    "bytes": 122924,
+    "transcript": [
+      {
+        "start": 0.25,
+        "end": 7.31,
+        "text": "Fine! The door was propped open. I stepped onto the colonnade at eleven eighteen, and I saw Julian rushing away from Arthur's safe.",
+        "isLieSegment": false
+      }
+    ]
+  },
+  "julian_statement": {
+    "file": "./assets/audio/julian_statement.mp3",
+    "duration": 13.59,
+    "bytes": 218540,
+    "transcript": [
+      {
+        "start": 0.25,
+        "end": 2.94,
+        "text": "Arthur owed me a signature, nothing more.",
+        "isLieSegment": false
+      },
+      {
+        "start": 3.24,
+        "end": 6.08,
+        "text": "I waited by the valet booth with empty hands.",
+        "isLieSegment": false
+      },
+      {
+        "start": 6.43,
+        "end": 10.24,
+        "text": "I never touched his study or that antique vault all evening.",
+        "isLieSegment": true
+      },
+      {
+        "start": 10.64,
+        "end": 13.29,
+        "text": "Check my parking stub if you doubt the clock.",
+        "isLieSegment": false
+      }
+    ]
+  },
+  "julian_crack": {
+    "file": "./assets/audio/julian_crack.mp3",
+    "duration": 10.58,
+    "bytes": 170156,
+    "transcript": [
+      {
+        "start": 0.25,
+        "end": 10.28,
+        "text": "Alright, stop! I tried the safe for the unsigned provenance deed, not Arthur. When the lights died at eleven ten, Clara was already inside the Glasshouse!",
+        "isLieSegment": false
+      }
+    ]
+  },
+  "clara_statement": {
+    "file": "./assets/audio/clara_statement.mp3",
+    "duration": 15.45,
+    "bytes": 248108,
+    "transcript": [
+      {
+        "start": 0.25,
+        "end": 3.62,
+        "text": "My West Wing lab went dark at eleven ten sharp.",
+        "isLieSegment": false
+      },
+      {
+        "start": 3.97,
+        "end": 7.79,
+        "text": "No power, no vents, just cold rain on the windowpane.",
+        "isLieSegment": false
+      },
+      {
+        "start": 8.19,
+        "end": 12.16,
+        "text": "I never set foot inside the Conservatory once the breaker tripped.",
+        "isLieSegment": true
+      },
+      {
+        "start": 12.61,
+        "end": 15.1,
+        "text": "There is no machine running anywhere near me.",
+        "isLieSegment": false
+      }
+    ]
+  },
+  "clara_crack": {
+    "file": "./assets/audio/clara_crack.mp3",
+    "duration": 10.61,
+    "bytes": 170540,
+    "transcript": [
+      {
+        "start": 0.25,
+        "end": 10.26,
+        "text": "That hum... you filtered out the rain. The Conservatory switched to backup at eleven eleven. Arthur discovered the compound. I locked the glass behind him.",
+        "isLieSegment": false
+      }
+    ]
+  },
+  "arthur_final_tape": {
+    "file": "./assets/audio/arthur_final_tape.mp3",
+    "duration": 8.62,
+    "bytes": 139052,
+    "transcript": [
+      {
+        "start": 0.25,
+        "end": 3.9,
+        "text": "Wait... the emergency generator just kicked on.",
+        "isLieSegment": false
+      },
+      {
+        "start": 4.35,
+        "end": 8.12,
+        "text": "No, Clara... why are you locking the conservatory door?",
+        "isLieSegment": true
+      }
+    ]
+  }
+}
